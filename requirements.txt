@@ -1,0 +1,6 @@
+PyQt5
+pymongo
+matplotlib
+pandas
+openpyxl
+requests

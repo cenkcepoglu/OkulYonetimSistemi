@@ -1,0 +1,145 @@
+/* ---------- Genel ---------- */
+QWidget {
+    font-family: "Segoe UI";
+    font-size: 10pt;
+    color: #2b2b2b;
+}
+
+/* ---------- Kara tahta: ana pencere ve menü ---------- */
+QMainWindow, #centralwidget {
+    background-color: #2f4f3a;
+}
+
+#btnAnaSayfa, #btnOgrenciler, #btnKurslar, #btnNotlar, #btnOdemeler, #btnRaporlar, #btnCikis {
+    background-color: transparent;
+    color: #f5f1e6;
+    border: 2px dashed rgba(245, 241, 230, 0.5);
+    border-radius: 6px;
+    padding: 10px 14px;
+    min-width: 120px;
+    font-family: "Segoe Print";
+    font-size: 11pt;
+}
+
+#btnAnaSayfa:hover, #btnOgrenciler:hover, #btnKurslar:hover, #btnNotlar:hover,
+#btnOdemeler:hover, #btnRaporlar:hover, #btnCikis:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-style: solid;
+}
+
+#btnCikis {
+    color: #f3b6a8;
+    border-color: rgba(243, 182, 168, 0.6);
+}
+
+/* ---------- Defter sayfası: içerik alanı ---------- */
+QStackedWidget {
+    background-color: #fbf7ec;
+    border: 1px solid #d9cfb4;
+    border-radius: 8px;
+}
+
+QStackedWidget > QWidget {
+    background-color: #fbf7ec;
+}
+
+/* ---------- Giriş kutuları ---------- */
+QLineEdit, QSpinBox, QComboBox {
+    background-color: white;
+    border: 1px solid #c9bd9c;
+    border-radius: 4px;
+    padding: 5px;
+}
+
+QLineEdit:focus, QSpinBox:focus, QComboBox:focus {
+    border: 2px solid #2f4f3a;
+}
+
+QComboBox QAbstractItemView {
+    background-color: white;
+    selection-background-color: #f2d98a;
+    selection-color: #2b2b2b;
+}
+
+/* ---------- Butonlar ---------- */
+QPushButton {
+    background-color: #2f4f3a;
+    color: #f5f1e6;
+    border: none;
+    border-radius: 5px;
+    padding: 7px 14px;
+}
+
+QPushButton:hover {
+    background-color: #3d6650;
+}
+
+QPushButton:pressed {
+    background-color: #24402e;
+}
+
+#btnSil, #btnKursSil, #btnKayitSil, #btnNotSil, #btnOdemeSil {
+    background-color: #a8483a;
+}
+
+#btnSil:hover, #btnKursSil:hover, #btnKayitSil:hover, #btnNotSil:hover, #btnOdemeSil:hover {
+    background-color: #8f3a2e;
+}
+
+/* ---------- Tablolar ve liste ---------- */
+QTableWidget, QListWidget {
+    background-color: white;
+    gridline-color: #e4dcc6;
+    border: 1px solid #d9cfb4;
+    selection-background-color: #f2d98a;
+    selection-color: #2b2b2b;
+}
+
+QHeaderView::section {
+    background-color: #2f4f3a;
+    color: #f5f1e6;
+    padding: 6px;
+    border: none;
+    font-weight: bold;
+}
+
+QTableCornerButton::section {
+    background-color: #2f4f3a;
+}
+
+QListWidget::item {
+    padding: 6px;
+    border-bottom: 1px dashed #e4dcc6;
+}
+
+/* ---------- Başlık ve bilgi yazıları ---------- */
+#lblHosgeldin {
+    font-family: "Segoe Print";
+    font-size: 20pt;
+    color: #2f4f3a;
+}
+
+#lblTatilBaslik, #lblOzet, #lblBorc, #lblOrtalama, #lblSeciliKurs {
+    font-weight: bold;
+    color: #2f4f3a;
+}
+
+/* ---------- Giriş ekranı ---------- */
+#girisEkrani {
+    background-color: #2f4f3a;
+}
+
+#girisEkrani QLabel {
+    color: #f5f1e6;
+}
+
+#lblBaslik {
+    font-family: "Segoe Print";
+    font-size: 18pt;
+}
+
+#girisEkrani QPushButton {
+    background-color: #f2d98a;
+    color: #2f4f3a;
+    font-weight: bold;
+}
