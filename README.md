@@ -55,7 +55,7 @@ Hazırlayan: Cenk Mahmutçepoğlu - 202513211902
 ## Ekran görüntüleri
 
 ### Giriş
-![Giriş ekranı](ekran_goruntuleri/giris.png)
+![Giriş ekranı](ekran_goruntuleri/Giris.png)
 
 ### Ana Sayfa
 ![Ana sayfa](ekran_goruntuleri/ana_sayfa.png)
