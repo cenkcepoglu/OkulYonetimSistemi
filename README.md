@@ -51,3 +51,26 @@ Hazırlayan: Cenk Mahmutçepoğlu - 202513211902
 - Ücretsizdir, API anahtarı gerektirmez.
 - İnternet bağlantısı yoksa program, en son alınan tatil listesini MongoDB'deki
   `tatiller` koleksiyonundan gösterir.
+
+## Ekran görüntüleri
+
+### Giriş
+![Giriş ekranı](ekran_goruntuleri/giris.png)
+
+### Ana Sayfa
+![Ana sayfa](ekran_goruntuleri/ana_sayfa.png)
+
+### Öğrenciler
+![Öğrenciler ekranı](ekran_goruntuleri/ogrenciler.png)
+
+### Kurslar
+![Kurslar ekranı](ekran_goruntuleri/kurslar.png)
+
+### Notlar
+![Notlar ekranı](ekran_goruntuleri/notlar.png)
+
+### Ödemeler
+![Ödemeler ekranı](ekran_goruntuleri/odemeler.png)
+
+### Raporlar
+![Raporlar ekranı](ekran_goruntuleri/raporlar.png)
